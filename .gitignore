@@ -1,0 +1,15 @@
+# Your API key: never commit this
+.streamlit/secrets.toml
+.env
+
+# Your documents and the vector store built from them (may be copyrighted; rebuild locally)
+pdfs/*.pdf
+chroma_db/
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
